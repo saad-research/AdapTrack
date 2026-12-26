@@ -6,6 +6,8 @@ weights alone.
 Code and results for *AdapTrack: Task Provenance from Merged LoRA Weights
 Alone* (ATTRIB Workshop, NeurIPS 2026).
 
+**Paper:** [OpenReview](https://openreview.net/forum?id=aPZTK11i6T) · **Project page:** [saad-research.github.io/adaptrack](https://saad-research.github.io/adaptrack/)
+
 Merging parameter-efficient adapters is routine: download several LoRA
 adapters, combine them with task arithmetic, TIES or DARE, publish the result.
 What gets published is a set of weights. What usually doesn't is the list of
@@ -40,7 +42,8 @@ adapter is a negative.
       train/     adapter training (adapter.py)
     docs/        merge-semantics.md, setup-handoff.md
     results/     JSON backing every reported number
-    figs/        composition.pdf
+    figs/        pipeline, lambda_bins, defense_gap, composition (PDF + PNG)
+    notebook/    camera-ready notebook
 
 Adapter weights, merges and datasets aren't tracked. Results and figures are,
 deliberately — they're small, and they're the evidence.
@@ -223,6 +226,18 @@ that moves.
 Holding fine-tuning set size fixed at n=2500 removes size as a confound and
 also removes it as a variable. Real merges combine adapters trained on whatever
 data their producers had, and that case is untested.
+
+## Citation
+
+```bibtex
+@inproceedings{shareef2026adaptrack,
+  title     = {AdapTrack: Task Provenance from Merged LoRA Weights Alone},
+  author    = {Shareef, Mohammed Saad},
+  booktitle = {3rd Workshop on Attributing Model Behavior at Scale (ATTRIB), NeurIPS 2026},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=aPZTK11i6T}
+}
+```
 
 ## Licenses
 
